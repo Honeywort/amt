@@ -1,10 +1,10 @@
 # Account Management Tool
 
 ## Who is this program for
-A program for those who have a large number of accounts(sub-accounts) on exchanges (Binance and ByBit)
+A tool for managing numerous Binance, Bybit and GateIO accounts and sub-accounts.
 
 ## What is this program for
-The program allows you to transfer assets between the main account and sub-accounts. Transfers are made within the main account.
+Transfer assets seamlessly between the main account and sub-accounts.
 
 ## Security of Your accounts
 Security lies in your live API keys. And where you use the program.
@@ -15,7 +15,7 @@ Security lies in your live API keys. And where you use the program.
 - GateIO (Spot, Futures perpetual/delivery wallets)
 
 ## How it is working
-At the moment the program uses exchange APIs to check balances. This does not happen quickly if you have many accounts.
+The program currently uses exchange APIs to retrieve balances. If you have many accounts, loading balance data may take longer.
 
 ## What is planned
-It is planned to add exchanges (upon request). It is also planned to add web sockets.
+Support for additional exchanges can be added upon request. WebSocket integration is planned for future releases.
